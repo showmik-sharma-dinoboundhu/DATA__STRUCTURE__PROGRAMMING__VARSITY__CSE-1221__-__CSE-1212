@@ -63,7 +63,7 @@ int main()
     display_array(a,n+1);
 
     
-    printf("Deleting::");
+    printf("Deleting:");
     delete_array(a, n, pos);
     display_array(a,n);
 
