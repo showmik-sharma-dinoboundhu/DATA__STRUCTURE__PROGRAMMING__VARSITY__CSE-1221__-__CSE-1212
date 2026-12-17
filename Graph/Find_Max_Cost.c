@@ -73,7 +73,17 @@ void display_graph_simple()
 
 void display_graph_advanced()
 {
-    printf("Finding Maximum Cost...\n");
+    for(int i = 0; i < MAX; i++)
+    {
+        printf("%d ", i);
+
+        for(int j = 0; j < MAX; j++)
+        {
+            printf("%d ", myGraph[i][j]);
+        }
+
+        printf("\n");
+    }
 }
 
 int main()

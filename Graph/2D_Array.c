@@ -6,8 +6,6 @@ int myGraph[MAX][MAX];
 
 void display_graph_simple()
 {
-    printf("2D Array:\n");
-
     for(int i = 0; i < MAX; i++)
     {
         for(int j = 0; j < MAX; j++)
